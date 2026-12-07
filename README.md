@@ -1,95 +1,148 @@
-![浮光 Lights](assets/01_github_hero_banner.png)
+<p align="center">
+  <img src="assets/01_github_hero_banner.png" width="100%" alt="Lights — True hardware brightness and contrast control with real Liquid Glass refraction for Windows 11">
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/mohoomohoo/lights/releases/tag/v0.4.0"><img src="https://img.shields.io/badge/Download%20Lights-for%20Windows-0078D6?style=for-the-badge" height="42" alt="Download Lights for Windows"></a>
+</p>
 
-# 浮光 Lights
+<p align="center">
+  <img src="https://img.shields.io/badge/version-v0.4.0%20beta-6C8CFF" alt="Version v0.4.0 beta">
+  <img src="https://img.shields.io/badge/Windows%2011-x64-0078D6" alt="Windows 11 x64">
+  <img src="https://img.shields.io/badge/idle%20RAM-~10%20MiB-5BD68A" alt="~10 MiB idle">
+  <img src="https://img.shields.io/badge/closed%20GPU-0%25-5BD68A" alt="0% GPU">
+  <img src="https://img.shields.io/badge/Free-%C2%B7%20Offline-8E95A5" alt="Free · Offline">
+  <a href="https://github.com/mohoomohoo/lights/stargazers"><img src="https://img.shields.io/github/stars/mohoomohoo/lights?style=flat&color=FFD60A&logo=github" alt="GitHub stars"></a>
+  <a href="https://github.com/mohoomohoo/lights/releases"><img src="https://img.shields.io/github/downloads/mohoomohoo/lights/total?color=5BD68A&label=downloads" alt="Total downloads"></a>
+</p>
 
-![Version](https://img.shields.io/badge/Version-v0.4.0%20Beta-2b2d30?style=flat-square)
-![Platform](https://img.shields.io/badge/Platform-Windows%2011%20x64-2b2d30?style=flat-square)
-![Privacy](https://img.shields.io/badge/%E5%85%8D%E8%B4%B9-%E7%BA%AF%E7%A6%BB%E7%BA%BF%20%C2%B7%20%E9%9B%B6%E9%81%A5%E6%B5%8B-2b2d30?style=flat-square)
-![Package](https://img.shields.io/badge/Package-%E7%BB%BF%E8%89%B2%E5%85%8D%E5%AE%89%E8%A3%85-2b2d30?style=flat-square)
+<p align="center">
+  <a href="#features"><b>Features</b></a> &nbsp;·&nbsp;
+  <a href="#quick-start"><b>Quick Start</b></a> &nbsp;·&nbsp;
+  <a href="#compatibility"><b>Compatibility</b></a> &nbsp;·&nbsp;
+  <a href="#security"><b>Security &amp; Privacy</b></a> &nbsp;·&nbsp;
+  <a href="#faq"><b>FAQ</b></a> &nbsp;|&nbsp;
+  <b>English</b> &nbsp;/&nbsp; <a href="README.zh-CN.md">简体中文</a>
+</p>
 
-**Windows 11 极简多屏硬件亮度与对比度调节工具。**  
-只做真实显示器硬件调光（DDC/CI + 笔记本 WMI），不做发灰发雾的软件遮罩。
+<h3 align="center">True hardware brightness &amp; contrast control for Windows 11 multi-monitor desks.<br>Cursor-following hotkeys. Real Liquid Glass refraction. Free, offline, zero telemetry.</h3>
 
-[**前往 Releases 下载绿色版 (`Lights-0.4.0-win-x64-portable.zip`) →**](https://github.com/mohoomohoo/lights/releases)
-
-<sub>免费闭源软件 · 通过 GitHub Releases 免费分发 · 零联网 · 零遥测 · 无广告</sub>
-
-</div>
-
----
-
-## 核心特性
-
-### 鼠标在哪块屏，就只调哪块屏
-
-在多屏桌面上，伸手摸显示器背后的物理按键并不顺手，拉软件遮罩又会让画面发灰。浮光直接通过硬件通道调节显示器背光：将鼠标移到目标屏幕，按 **`Alt + F11`**（调暗）或 **`Alt + F12`**（调亮）即可只调节当前屏幕。
-
-- **长按平滑连续调节**：按住快捷键可平滑增减亮度，松手即停。
-- **跨屏自动跟随**：按住快捷键期间将鼠标移向另一块屏幕，自动切换目标屏，不误调相邻显示器。
-- **双样式屏显 HUD**：支持「纯数字」与「20 格分段条」两种屏显样式，可自定义快捷键、调节步进与三种目标屏策略。
-
-![屏显 HUD 与实时折射](assets/02_feature_hud_refraction.png)
-
----
-
-### 液态玻璃质感与托盘快控
-
-浮光内置自研 `D3D11 + HLSL + DirectComposition` 光学折射引擎。即便 Windows 关闭了系统透明效果，界面仍保留晶透折射、曲边高光与拖拽时的流动折射表现，搭配正版 **OPPO Sans 4.0** 字体与原创「浮光折射（Prism Halo）」图标。
-
-- **托盘快控浮层**：系统托盘左键、右键统一开合紧凑快控面板，按住空白区可自由拖动并触发实时玻璃折射。
-- **自定义显示组**：将多台显示器编组后，支持 **差值同步**（保持各屏原有亮度差）或 **等比同步** 联动调节。
-
-![托盘快控浮层与自定义显示组](assets/03_feature_tray_and_groups.png)
+<p align="center">
+  <sub>Freeware (closed-source) · No-install Portable ZIP (67.1 MiB) · SHA-256 verified · Windows 11 24H2 / 25H2 (x64)</sub>
+</p>
 
 ---
 
-### 单列四页签设置与轻量化待机
+<a id="features"></a>
 
-设置主窗采用克制的单列四页签布局，支持 **深色 / 浅色 / 自动适配** 三种玻璃调性：
-
-- **逐屏**：调节单屏亮度、设定屏幕亮度下限（`0 / 10 / 15 / 25%`）、锁定或禁用单屏、按需显式探测硬件对比度（`VCP 0x12`）并提供一键撤销。
-- **显示组**：管理多屏分组与差值/等比同步策略。
-- **热键与屏显**：自定义热键、步进、目标屏策略、HUD 样式及开机自启。
-- **诊断**：查看各屏通道与能力状态，一键导出诊断 JSON 用于反馈硬件兼容问题。
-
-在后台静置冷待机状态下，内存占用仅约 **10 MiB**；关闭窗口后 GPU 占用降至 **0%**。
-
-![设置主窗深浅双色适配](assets/04_feature_settings_dark_light.png)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Point at a screen. Adjust its real backlight.</h3>
+      Native <b>DDC/CI</b> for external monitors and <b>WMI</b> for laptop panels — never a washed-out gray software overlay. Press <code>Alt + F11</code> / <code>Alt + F12</code> and only the monitor under your cursor responds.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Real Liquid Glass on Windows 11</h3>
+      Built on a custom <b>D3D11 + HLSL + DirectComposition</b> optical refraction engine. Crisp curved-edge highlights and live refraction while dragging — even when Windows transparency effects are turned off.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>Fast tray flyout &amp; display groups</h3>
+      Left- or right-click the tray icon to open the compact glass flyout. Drag it anywhere by empty space, or group displays for <b>offset sync</b> or <b>proportional sync</b>.
+    </td>
+    <td valign="top">
+      <h3>Quiet in the background</h3>
+      Around <b>~10 MiB</b> RAM at cold idle and <b>0% GPU</b> when windows are closed. Completely offline with zero accounts, zero analytics, and zero ads.
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 快速上手
+### Cursor-Following Hardware Dimming &amp; Optical HUD
 
-1. 前往 [Releases](https://github.com/mohoomohoo/lights/releases) 下载 `Lights-0.4.0-win-x64-portable.zip`（建议同步下载 `SHA256SUMS.txt` 校验文件完整性）。
-2. 将压缩包解压到任意固定目录（绿色便携版，无需安装），双击 `Lights.exe` 启动。
-3. 将鼠标移到想要调节的屏幕上，按默认热键 **`Alt + F11`** / **`Alt + F12`** 调节硬件亮度，或点击托盘图标打开快控浮层。
+<p align="center">
+  <img src="assets/02_feature_hud_refraction.png" width="100%" alt="Lights optical refraction HUD showing cursor-following hardware brightness adjustment">
+</p>
 
-> 使用外接显示器前，请先确认显示器自身 OSD 菜单中已开启 **DDC/CI**。
+- **Zero mis-adjustments**: Move your pointer onto any monitor and press **`Alt + F11`** (dim) or **`Alt + F12`** (brighten) to control only that display's real hardware backlight.
+- **Smooth hold &amp; cross-monitor follow**: Hold the hotkey for continuous adjustment; slide your cursor onto an adjacent display while holding and Lights switches targets automatically, stopping the instant you release.
+- **Clean HUD choices**: Pick between a minimal **numeric readout** or a **20-segment bar**, paired with custom hotkeys, custom step sizes, and three target-display strategies.
 
 ---
 
-## 系统与硬件支持边界
+### Compact Tray Flyout &amp; Custom Display Groups
 
-浮光当前处于 `v0.4.0` 公测阶段，以下为如实列出的实测范围与已知限制：
+<p align="center">
+  <img src="assets/03_feature_tray_and_groups.png" width="100%" alt="Lights tray flyout with live drag refraction and custom display groups">
+</p>
 
-| 项目 | 状态 | 说明 |
+- **Unified tray interaction**: Left-click or right-click the tray icon to toggle the compact Liquid Glass flyout. Grab any empty area to reposition it with live optical refraction.
+- **Multi-monitor groups**: Combine displays into custom groups using **Offset Sync** (keeps each monitor's relative brightness delta) or **Proportional Sync** (scales screens together).
+- **Thoughtful typography &amp; craft**: Ships with licensed **OPPO Sans 4.0** and the original **Prism Halo** icon.
+
+---
+
+### Four-Tab Settings with Dark, Light &amp; Auto Glass
+
+<p align="center">
+  <img src="assets/04_feature_settings_dark_light.png" width="100%" alt="Lights single-column settings window in dark and light glass themes">
+</p>
+
+A clean single-column layout organized into four focused tabs, with **Dark**, **Light**, and **Auto** glass appearances:
+
+| Tab | What it controls |
+| --- | --- |
+| **Displays** | Per-display brightness, safety floor (`0 / 10 / 15 / 25%`), lock or disable individual screens, explicit hardware contrast (`VCP 0x12`) probe with one-click undo |
+| **Groups** | Create custom multi-monitor groups with Offset Sync or Proportional Sync |
+| **Hotkeys &amp; HUD** | Custom shortcuts, step size, 3 target-display modes, numeric / 20-segment bar HUD, launch at startup |
+| **Diagnostics** | Inspect hardware channel status and export a one-click diagnostic JSON for compatibility reports |
+
+---
+
+<a id="quick-start"></a>
+
+## Quick Start
+
+1. Download **`Lights-0.4.0-win-x64-portable.zip`** (67.1 MiB) from [GitHub Releases](https://github.com/mohoomohoo/lights/releases/tag/v0.4.0) and optionally verify it with `SHA256SUMS.txt`.
+2. Extract the portable archive to any permanent folder and run **`Lights.exe`** — no installer required.
+3. Hover over any monitor and press **`Alt + F11`** / **`Alt + F12`**, or click the system tray icon to open the quick flyout.
+
+> **External monitors**: Make sure **DDC/CI** is enabled in your monitor's built-in OSD menu before use.
+
+---
+
+<a id="compatibility"></a>
+
+## Compatibility &amp; Honest Limits
+
+Lights `v0.4.0` is a public beta. Here is what has been verified on real hardware and where known limits apply:
+
+| Scope | Status | Details |
 | --- | --- | --- |
-| 操作系统 | 已实测通过 | Windows 11 `24H2 / 25H2`（64 位 `win-x64`）；暂不支持 macOS 或 ARM64 设备 |
-| 常规 `0–100` 量程 DDC/CI 外接屏 | 已实测通过 | 已在 MSI、华硕 ROG 等外接显示器实机验证，需在显示器 OSD 菜单开启 `DDC/CI` |
-| Windows 笔记本内置屏（WMI） | 公测验证中 | 已内置 WMI 硬件调光通道，不同机型表现正在收集反馈 |
-| 非 `0–100` 原生量程显示器 | 实验性支持 | 部分特殊量程固件的步进或上限可能存在偏差 |
-| 硬件对比度（`VCP 0x12`） | 按需显式探测 | 在「逐屏」页签手动探测后开放，并支持一键撤销；部分 HDR / OLED 色彩模式会锁定硬件对比度 |
-| 扩展坞 / 转接线 / KVM / DisplayLink | 存在硬件限制 | 部分转接设备或线材会拦截 DDC/CI 通信，导致外接屏无法响应硬件指令 |
+| **OS &amp; Architecture** | Verified | Windows 11 `24H2` / `25H2` (`win-x64`). macOS and ARM64 are not supported. |
+| **Standard `0–100` DDC/CI Monitors** | Verified | Tested on external displays including MSI and ASUS ROG monitors. Requires `DDC/CI` enabled in the monitor OSD. |
+| **Laptop Internal Panels (WMI)** | Public Beta | Native WMI brightness channel is built in and actively being verified across laptop models. |
+| **Hardware Contrast (`VCP 0x12`)** | Explicit Probe | Probed on demand inside the **Displays** tab with one-click undo. Some HDR / OLED picture modes lock hardware contrast in firmware. |
+| **Non-`0–100` Native Range Displays** | Experimental | Monitors using non-standard native VCP ranges may show uneven steps or range offsets. |
+| **Docks / Adapters / KVM / DisplayLink** | Hardware Limit | Some hubs, dongles, KVMs, and DisplayLink bridges block DDC/CI commands between Windows and the monitor. |
 
 ---
 
-## 安全、隐私与文件校验
+<a id="security"></a>
 
-- **零联网、零遥测**：浮光为纯离线本地程序，不发起网络请求，不收集任何使用数据。全局热键仅用于在本地响应你绑定的快捷键组合，绝不记录、不落盘、不上传任何其他按键内容。
-- **Windows SmartScreen 提示说明**：当前为免费公测版，暂未购置商业代码签名证书。首次运行时系统可能弹出 Windows SmartScreen 拦截提示，确认文件来自本仓库 Releases 后，点击 **「更多信息 → 仍要运行」** 即可。
-- **SHA-256 校验**：你可以在解压前通过 PowerShell 核对压缩包哈希值是否与 `SHA256SUMS.txt` 一致：
+## Security, Privacy &amp; Verification
+
+- **100% offline, zero telemetry**: Lights makes no network connections and collects no usage data. All settings are stored locally under `%LocalAppData%\Lights\`.
+- **Transparent hotkey hook**: Global hotkeys use `WH_KEYBOARD_LL` strictly to detect your bound shortcut combinations locally. Keystrokes are never recorded, stored, or transmitted.
+- **Windows SmartScreen notice**: As a free public beta without a commercial code-signing certificate yet, Windows SmartScreen may show an unrecognized-app warning on first launch. After verifying the download source and SHA-256 hash, click **More info → Run anyway**.
+- **SHA-256 verification** (`v0.4.0`):
+
+```text
+Lights-0.4.0-win-x64-portable.zip  ca9880510c7abc0738bfd6f9b0d7a2fae7c3b902a810708f122fde371c7d2d4b
+Lights.exe                         74bffa6ceb6e07a19215527127b8ad86d50215a8a0e1948982f2704f49f46b76
+```
 
 ```powershell
 Get-FileHash .\Lights-0.4.0-win-x64-portable.zip -Algorithm SHA256
@@ -97,35 +150,53 @@ Get-FileHash .\Lights-0.4.0-win-x64-portable.zip -Algorithm SHA256
 
 ---
 
-## 常见问题
+<a id="faq"></a>
 
-**Q：外接显示器无法调节，或拖动滑块没有变化怎么办？**  
-请依次排查：
-1. 进入显示器机身 OSD 菜单，确认 `DDC/CI` 处于开启状态。
-2. 检查是否经过扩展坞、转接线、KVM 或 DisplayLink 连接——部分中转设备会拦截 DDC/CI 信号，可尝试直连排查。
-3. 检查显示器是否开启了会锁定背光或对比度的特定 HDR / OLED 色彩模式。  
-若仍无法调节，请在软件「诊断」页签导出诊断 JSON，提交到 Issues 协助定位。
+## FAQ
 
-**Q：为什么免费分发但不公开源码？**  
-浮光是免费闭源的独立桌面软件，业务源码不公开。本仓库用于承载公开介绍文档、通过 GitHub Releases 免费分发便携版与校验文件，并在 Issues 中收集硬件兼容性反馈。
+<details>
+<summary><b>My external monitor does not respond to brightness changes. What should I check?</b></summary>
+<br>
+1. Open your monitor's physical OSD menu and verify that <b>DDC/CI</b> is turned on.<br>
+2. If you connect through a USB-C dock, adapter, KVM switch, or DisplayLink hub, test a direct DisplayPort / HDMI connection — many intermediaries filter out DDC/CI packets.<br>
+3. Check whether an HDR or OLED preset is locking backlight or contrast controls.<br>
+If it still fails, export a diagnostic JSON from the <b>Diagnostics</b> tab and attach it to a GitHub Issue.
+</details>
 
-**Q：为什么某些显示器默认不显示对比度调节，需要先“探测”？**  
-不同显示器固件对 `VCP 0x12`（硬件对比度）的实现差异较大，部分机型在特定色彩模式下会直接锁定或出现异常值。显式探测加一键撤销可以避免在不知情的情况下误改出厂观感。
+<details>
+<summary><b>Is Lights open source?</b></summary>
+<br>
+No. Lights is <b>free, closed-source freeware</b> distributed at no cost via GitHub Releases. This repository hosts documentation, standalone portable releases, SHA-256 checksums, and public compatibility issue tracking.
+</details>
 
-**Q：如何彻底卸载清理？**  
-浮光为便携绿色包，不包含安装程序。如果你开启过开机自启，请先在「热键与屏显」中关闭开机自启，退出托盘程序后直接删除解压目录即可；本地配置与日志位于 `%LocalAppData%\Lights\`，如需一并清理可手动删除该文件夹。
+<details>
+<summary><b>Why is hardware contrast hidden behind a manual probe?</b></summary>
+<br>
+Monitor firmware implementations of <code>VCP 0x12</code> vary widely, and some HDR / OLED profiles lock or misreport contrast values. Probing explicitly inside <b>Displays</b> — paired with one-click undo — prevents unintended changes to your calibrated look.
+</details>
+
+<details>
+<summary><b>How do I completely remove Lights?</b></summary>
+<br>
+Lights is a standalone portable build with no installer. If you enabled launch at startup, toggle it off in <b>Hotkeys &amp; HUD</b>, exit Lights from the tray, delete the extracted folder, and optionally remove <code>%LocalAppData%\Lights\</code>.
+</details>
 
 ---
 
-## 兼容性反馈
+## Report a Compatibility Issue
 
-多屏与硬件生态差异很大，公测期间非常欢迎提交不同显示器或笔记本的实测情况。前往 [Issues](https://github.com/mohoomohoo/lights/issues) 反馈兼容问题时，建议附带以下信息：
+Multi-monitor hardware varies across vendors, cables, and firmware. If you run into a display that won't respond or want to share laptop WMI beta results, open an [Issue](https://github.com/mohoomohoo/lights/issues) with:
 
 ```text
-- 系统版本：例如 Windows 11 24H2 / 25H2 (x64)
-- 设备型号：外接显示器型号（或笔记本型号）
-- 连接方式：DP / HDMI / Type-C 直连，或扩展坞/转接线型号
-- 显示器状态：OSD 中是否已开启 DDC/CI，是否处于 HDR / OLED 特定模式
-- 问题描述：实际现象与复现步骤
-- 诊断文件：请附上「诊断」页签一键导出的诊断 JSON
+- Windows build: e.g. Windows 11 24H2 / 25H2 (x64)
+- Display / laptop model:
+- Connection: Direct DP / HDMI / USB-C, or dock / adapter / KVM model
+- Monitor OSD state: DDC/CI enabled? HDR / OLED mode active?
+- What happened:
+- Diagnostic JSON: attach the file exported from the Diagnostics tab
 ```
+
+<p align="center">
+  <br>
+  <a href="https://github.com/mohoomohoo/lights/releases/tag/v0.4.0"><img src="https://img.shields.io/badge/Download%20Lights%20v0.4.0-Standalone%20ZIP%20(67.1%20MiB)-0078D6?style=for-the-badge" height="40" alt="Download Lights v0.4.0"></a>
+</p>
