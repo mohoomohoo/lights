@@ -1,0 +1,13 @@
+浮光（Lights）隐私声明
+适用版本：0.4.0 公测版
+
+浮光离线运行，不主动联网，无遥测、账号、广告或上传。托盘与设置使用本地界面资源。缺少 WebView2 时，补装链接仅在用户主动点击后交给系统浏览器打开。Microsoft Evergreen Runtime 由微软独立维护。
+
+本机存储
+• %LocalAppData%\Lights\ 保存配置、配置备份、诊断日志、本地 WebView2 配置和界面缓存。
+• .NET 单文件宿主默认可在 %TEMP%\.net\Lights\ 创建运行所需的组件缓存。DOTNET_BUNDLE_EXTRACT_BASE_DIR 可覆盖缓存位置。
+• 导出诊断时，报告写入应用显示的本地位置。使用 --dump-diagnostics 时写入指定位置。共享报告前请核对其中的显示器标识、诊断事件和本地路径。
+• 可选开机自启使用 HKCU\Software\Microsoft\Windows\CurrentVersion\Run\Lights。关闭设置中的开机自启开关即移除此注册表值。
+
+全局快捷键
+全局低级键盘钩子 WH_KEYBOARD_LL 仅在内存中实时识别已绑定调光快捷键并处理松键和重复事件。浮光绝不记录、不落盘、不上传任何其他按键输入。
